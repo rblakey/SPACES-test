@@ -16,3 +16,10 @@ ggplot(data = dat, aes(x=x, y=y)) + geom_point() +
 dat <- complete_old
 
 ggplot(data = dat, aes(x = year, y = genus)) + geom_jitter()
+
+# betty's code this script file
+
+# test boxplot
+ggplot(data = dat, aes(x = hindfoot_length, fill = sex)) +
+  geom_boxplot(alpha = 0.8) +
+  coord_flip()
