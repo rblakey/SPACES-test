@@ -23,3 +23,8 @@ ggplot(data = dat, aes(x = year, y = genus)) + geom_jitter()
 ggplot(data = dat, aes(x = hindfoot_length, fill = sex)) +
   geom_boxplot(alpha = 0.8) +
   coord_flip()
+
+# using full complete_old dataset, new plot
+ggplot(data = complete_old, mapping = aes(x=weight, y=hindfoot_length, color = year)) + 
+  geom_point(alpha = 0.2) +
+  scale_color_viridis_c() 
